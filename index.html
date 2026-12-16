@@ -860,6 +860,31 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>[dir="rtl"]{font-family:'Alexandria',sans-serif;text-align:right}.ar{display:block;font-family:'Alexandria',sans-serif;max-width:100%;overflow-wrap:break-word}.hero__lead .ar{text-align:left}</style>
+
+<style data-v10>
+#proof-strip{padding:clamp(28px,5vh,56px) var(--space-1);background:var(--color-1);color:var(--color-2)}
+#proof-strip .proof__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#proof-strip .proof__item{padding:22px;border:1px solid color-mix(in srgb,var(--color-2) 18%,transparent);border-radius:var(--radius-1)}
+#proof-strip .proof__num{font-family:var(--font-1);font-size:clamp(38px,5vw,68px);font-weight:800;line-height:.95;color:var(--color-3)}
+#proof-strip .proof__name{margin-top:8px;font-family:var(--font-1);font-size:20px;font-weight:700}
+#proof-strip .proof__line{margin-top:5px;color:var(--color-5);font-size:15px;line-height:1.55}
+@media(min-width:900px){#proof-strip .proof__grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#work .case__media::after{inset:18% 0 0;background:linear-gradient(to top,color-mix(in srgb,var(--color-1) 92%,transparent) 18%,transparent)}
+#work .case__proof{display:grid;gap:4px;color:var(--color-2);font-size:14.5px;line-height:1.55}
+#work .case__proof b{color:var(--color-3);font-weight:800}
+#work .case__tech{color:var(--color-5);font-size:13px;letter-spacing:.02em}
+#work .case__live{display:inline-flex;align-items:center;gap:8px;color:var(--color-2);font-weight:800;font-size:15px;text-decoration:none}
+#work .case__live::before{content:"";width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px color-mix(in srgb,#22c55e 25%,transparent)}
+@media(max-width:640px){#work .case{aspect-ratio:4/5.6}#work .case__proof{font-size:13.5px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Pricing depends on scope and is confirmed clearly after a free WhatsApp consultation before work starts."}},
+{"@type":"Question","name":"Will I see a sample first?","acceptedAnswer":{"@type":"Answer","text":"Yes. You approve the sample first, and only then we publish and connect your domain."}},
+{"@type":"Question","name":"What about support after launch?","acceptedAnswer":{"@type":"Answer","text":"Support continues after launch for updates, improvements and problem solving on the company WhatsApp."}},
+{"@type":"Question","name":"Where are you based?","acceptedAnswer":{"@type":"Answer","text":"Alexandria, Egypt, working with clients everywhere online in Arabic and English."}}
+]}
+</script>
 </head>
 <body class="m-text">
 <a class="skip" href="#main">Skip to content</a>
@@ -897,7 +922,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <p class="m-text-5 hero__lead">Cyber Code — SOFTWARE COMPANY. <span class="ar" dir="rtl" lang="ar">نبني مواقع وأنظمة وبرمجيات تليق بطموحك، من الفكرة حتى الإطلاق.</span></p>
     <a class="m-link hero__link" href="#work"><span class="m-link__label">See the work</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
   </div>
-  <h1 class="m-text-2 hero__title" id="hero-title" style="--len:5"><span class="hero__word"><span class="hero__mask"><span class="hero__glyphs">Cyber</span></span></span><span class="hero__period" aria-hidden="true"><span class="hero__stage"><span class="hero__orbit"><span class="hero__moon"></span></span><span class="hero__aperture" data-8b-box="hero-ap"><img class="hero__img" src="assets/img/hero.jpg" width="1200" height="1200" alt="" fetchpriority="high"><span class="hero__tint"></span></span></span></span></h1>
+  <h1 class="m-text-2 hero__title" id="hero-title" style="--len:5"><span class="hero__word"><span class="hero__mask"><span class="hero__glyphs">Cyber</span></span></span><span class="hero__period" aria-hidden="true"><span class="hero__stage"><span class="hero__orbit"><span class="hero__moon"></span></span><span class="hero__aperture" data-8b-box="hero-ap"><img decoding="async" class="hero__img" src="assets/img/hero.jpg" width="1200" height="800" alt="" fetchpriority="high"><span class="hero__tint"></span></span></span></span></h1>
 </section>
 
 <!-- statement: two-line statement of what the studio does, a lead paragraph and an index of links into the page (animation: scene:statement) -->
@@ -918,6 +943,16 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 
+<!-- proof strip: truthful numbers only -->
+<section id="proof-strip" aria-label="Cyber Code proof">
+  <div class="proof__grid">
+    <div class="proof__item"><div class="proof__num">5</div><div class="proof__name">Live Systems</div><p class="proof__line" dir="rtl" lang="ar">خمسة أنظمة ومشاريع حقيقية شغالة على الإنترنت دلوقتي وتقدر تفتحها بنفسك</p></div>
+    <div class="proof__item"><div class="proof__num">24/7</div><div class="proof__name">WhatsApp Ordering</div><p class="proof__line" dir="rtl" lang="ar">طلبك يوصل واتساب الشركة في أي وقت من صفحة المشروع على طول</p></div>
+    <div class="proof__item"><div class="proof__num">Alexandria</div><div class="proof__name">Based in Egypt</div><p class="proof__line" dir="rtl" lang="ar">شركة برمجيات من إسكندرية وبتشتغل مع عملاء أونلاين في أي مكان</p></div>
+    <div class="proof__item"><div class="proof__num">AR + EN</div><div class="proof__name">Arabic and English</div><p class="proof__line" dir="rtl" lang="ar">دعم وتواصل بالعربي والإنجليزي من أول الاستشارة لحد بعد الإطلاق</p></div>
+  </div>
+</section>
+
 <!-- work: case studies: five large cards on a horizontal track (demo: five client launches) (animation: scene:work) -->
 <section id="work" data-8b-section="work" aria-labelledby="work-title" data-8b-box="work">
   <div class="work__plate" aria-hidden="true"></div>
@@ -929,29 +964,29 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <div class="work__window">
       <ul class="work__track" data-8b-items data-8b-fixed="5" data-8b-box="work-track@section">
         <li class="case" data-8b-box="work-case">
-          <div class="case__media"><img class="case__img" src="assets/img/team.jpg" width="1600" height="1000" alt="A rider on an electric bike on a seaside promenade under a wide blue sky" loading="lazy"></div>
+          <div class="case__media"><img decoding="async" class="case__img" src="assets/img/team.jpg" width="1200" height="800" alt="Cyber Code team building a web system" loading="lazy"></div>
           <span class="m-badge case__tag">Web System</span>
-          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/alrahma-labor/" target="_blank" rel="noopener noreferrer" style="color:inherit">Al-Rahma Labor System</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">نظام إدارة شركة توريد عمالة: أقسام وعمال وشركات ومصروفات.</p></div>
+          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/alrahma-labor/" target="_blank" rel="noopener noreferrer" style="color:inherit">Al-Rahma Labor System</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">نظام إدارة شركة توريد عمالة: أقسام وعمال وشركات ومصروفات.</p><div class="case__proof" dir="rtl" lang="ar"><span><b>المشكلة</b> إدارة العمال والشركات والمصروفات كانت متفرقة وصعبة المتابعة</span><span><b>الحل</b> نظام ويب بأقسام لكل شركة وملف لكل عامل وبحث وحساب مستحقات ومصروفات وصافي ربح</span><span><b>النتيجة</b> الشغل كله بقى في مكان واحد والفريق يقدر يتابعه من الموبايل والكمبيوتر</span></div><p class="case__tech">Web System · Firebase · Firestore · Arabic UI</p><a class="case__live" href="https://abdelhmid2.github.io/alrahma-labor/" target="_blank" rel="noopener noreferrer" aria-label="Open live project Al-Rahma Labor System"><span dir="rtl" lang="ar">افتح المشروع الحي</span></a></div>
         </li>
         <li class="case" data-8b-box="work-case">
-          <div class="case__media"><img class="case__img" src="assets/img/dashboard.jpg" width="1600" height="1000" alt="A smiling woman in an orange sweater against a lilac wall" loading="lazy"></div>
+          <div class="case__media"><img decoding="async" class="case__img" src="assets/img/dashboard.jpg" width="1200" height="800" alt="Analytics dashboard for YouTube channels" loading="lazy"></div>
           <span class="m-badge case__tag">Dashboard</span>
-          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/youtube-ai-dashboard/" target="_blank" rel="noopener noreferrer" style="color:inherit">YouTube AI Dashboard</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">لوحة متابعة قنوات يوتيوب بالإحصائيات والتقارير.</p></div>
+          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/youtube-ai-dashboard/" target="_blank" rel="noopener noreferrer" style="color:inherit">YouTube AI Dashboard</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">لوحة متابعة قنوات يوتيوب بالإحصائيات والتقارير.</p><div class="case__proof" dir="rtl" lang="ar"><span><b>المشكلة</b> متابعة قنوات يوتيوب وإحصائياتها كانت محتاجة تجميع يدوي متكرر</span><span><b>الحل</b> لوحة متابعة لمحطات القنوات بالمشتركين والمشاهدات والإعجاب وتصدير تقارير</span><span><b>النتيجة</b> كل قناة ليها محطتها وبياناتها واضحة في مكان واحد جاهز للمتابعة</span></div><p class="case__tech">Dashboard · YouTube Data · CSV Export</p><a class="case__live" href="https://abdelhmid2.github.io/youtube-ai-dashboard/" target="_blank" rel="noopener noreferrer" aria-label="Open live project YouTube AI Dashboard"><span dir="rtl" lang="ar">افتح المشروع الحي</span></a></div>
         </li>
         <li class="case" data-8b-box="work-case">
-          <div class="case__media"><img class="case__img" src="assets/img/night.jpg" width="1600" height="1000" alt="A baker in front of warmly lit wooden shelves of bread" loading="lazy"></div>
+          <div class="case__media"><img decoding="async" class="case__img" src="assets/img/night.jpg" width="1200" height="800" alt="Night shift program with prayer times and group chat" loading="lazy"></div>
           <span class="m-badge case__tag">Web App</span>
-          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/wardiyat-allayl/" target="_blank" rel="noopener noreferrer" style="color:inherit">Wardiyat Al-Layl</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">برنامج وردية الليل: أذكار وصلاة وشات جماعي وترتيب.</p></div>
+          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/wardiyat-allayl/" target="_blank" rel="noopener noreferrer" style="color:inherit">Wardiyat Al-Layl</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">برنامج وردية الليل: أذكار وصلاة وشات جماعي وترتيب.</p><div class="case__proof" dir="rtl" lang="ar"><span><b>المشكلة</b> فريق الوردية الليلية محتاج برنامج يجمعهم طول الوردية</span><span><b>الحل</b> أذكار وتسبيح ومواقيت صلاة وشات جماعي حقيقي وترتيب نقاط للمشاركين</span><span><b>النتيجة</b> برنامج حي بيستخدمه الفريق في وردية 9 بالليل لحد 9 الصبح</span></div><p class="case__tech">Web App · Firebase · Real Time Chat</p><a class="case__live" href="https://abdelhmid2.github.io/wardiyat-allayl/" target="_blank" rel="noopener noreferrer" aria-label="Open live project Wardiyat Al-Layl"><span dir="rtl" lang="ar">افتح المشروع الحي</span></a></div>
         </li>
         <li class="case" data-8b-box="work-case">
-          <div class="case__media"><img class="case__img" src="assets/img/farm.jpg" width="1600" height="1000" alt="Visitors walking among white statues in a gallery with blue walls" loading="lazy"></div>
+          <div class="case__media"><img decoding="async" class="case__img" src="assets/img/farm.jpg" width="1200" height="800" alt="Crops management system for farms" loading="lazy"></div>
           <span class="m-badge case__tag">Web System</span>
-          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/crops-management/" target="_blank" rel="noopener noreferrer" style="color:inherit">Crops Management</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">برنامج إدارة المحاصيل الزراعية ومتابعة المواسم.</p></div>
+          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/crops-management/" target="_blank" rel="noopener noreferrer" style="color:inherit">Crops Management</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">برنامج إدارة المحاصيل الزراعية ومتابعة المواسم.</p><div class="case__proof" dir="rtl" lang="ar"><span><b>المشكلة</b> متابعة المحاصيل والمواسم محتاجة تنظيم واضح بدل الورق المتفرق</span><span><b>الحل</b> برنامج لإدارة المحاصيل ومتابعة المواسم والبيانات من الموبايل</span><span><b>النتيجة</b> البيانات الزراعية بقت منظمة وسهلة الرجوع ليها في أي وقت</span></div><p class="case__tech">Web System · Arabic UI · Mobile Friendly</p><a class="case__live" href="https://abdelhmid2.github.io/crops-management/" target="_blank" rel="noopener noreferrer" aria-label="Open live project Crops Management"><span dir="rtl" lang="ar">افتح المشروع الحي</span></a></div>
         </li>
         <li class="case" data-8b-box="work-case">
-          <div class="case__media"><img class="case__img" src="assets/img/store.jpg" width="1600" height="1000" alt="Black wireless headphones lit in red and blue" loading="lazy"></div>
+          <div class="case__media"><img decoding="async" class="case__img" src="assets/img/store.jpg" width="1200" height="800" alt="E-commerce store with WhatsApp ordering" loading="lazy"></div>
           <span class="m-badge case__tag">E-Commerce</span>
-          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/rawaea-store/" target="_blank" rel="noopener noreferrer" style="color:inherit">Rawaea Store</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">متجر إلكتروني لعرض المنتجات والطلب عبر واتساب.</p></div>
+          <div class="case__text"><h3 class="m-text-4 case__name"><a href="https://abdelhmid2.github.io/rawaea-store/" target="_blank" rel="noopener noreferrer" style="color:inherit">Rawaea Store</a></h3><p class="m-text-5 case__line" dir="rtl" lang="ar">متجر إلكتروني لعرض المنتجات والطلب عبر واتساب.</p><div class="case__proof" dir="rtl" lang="ar"><span><b>المشكلة</b> المنتجات محتاجة واجهة بيع سريعة توصل العميل للطلب مباشرة</span><span><b>الحل</b> متجر إلكتروني يعرض المنتجات ويحول العميل لطلب واتساب جاهز</span><span><b>النتيجة</b> العميل يشوف المنتج ويطلب بضغطة من غير خطوات معقدة</span></div><p class="case__tech">E-Commerce · WhatsApp Ordering</p><a class="case__live" href="https://abdelhmid2.github.io/rawaea-store/" target="_blank" rel="noopener noreferrer" aria-label="Open live project Rawaea Store"><span dir="rtl" lang="ar">افتح المشروع الحي</span></a></div>
         </li>
       </ul>
     </div>
@@ -966,32 +1001,32 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
   <ul class="solutions__grid">
         <li><a class="solution" href="#order" data-order-solution="E-Commerce Store" aria-label="اطلب متجر إلكتروني">
-          <img class="solution__img" src="assets/img/showcase-ecommerce.jpg" width="1200" height="900" alt="An online storefront ready to sell" loading="lazy">
+          <img decoding="async" class="solution__img" src="assets/img/showcase-ecommerce.jpg" width="1200" height="900" alt="An online storefront ready to sell" loading="lazy">
           <span class="m-badge solution__tag">01</span>
           <span class="solution__text"><span class="m-text-4 solution__name">E-Commerce Store</span><span class="m-text solution__line" dir="rtl" lang="ar">متجر إلكتروني يعرض منتجاتك ويستقبل طلباتك طول اليوم</span><span class="solution__cta" dir="rtl" lang="ar">اطلب الحل ده</span></span>
         </a></li>
         <li><a class="solution" href="#order" data-order-solution="Pharmacy System" aria-label="اطلب نظام صيدلية">
-          <img class="solution__img" src="assets/img/showcase-pharmacy.jpg" width="1200" height="900" alt="Medicine blister packs arranged together" loading="lazy">
+          <img decoding="async" class="solution__img" src="assets/img/showcase-pharmacy.jpg" width="1200" height="900" alt="Medicine blister packs arranged together" loading="lazy">
           <span class="m-badge solution__tag">02</span>
           <span class="solution__text"><span class="m-text-4 solution__name">Pharmacy System</span><span class="m-text solution__line" dir="rtl" lang="ar">نظام صيدلية يدير المخزون والروشتات والمبيعات بدقة</span><span class="solution__cta" dir="rtl" lang="ar">اطلب الحل ده</span></span>
         </a></li>
         <li><a class="solution" href="#order" data-order-solution="Mobile Store" aria-label="اطلب متجر موبايلات">
-          <img class="solution__img" src="assets/img/showcase-mobile-store.jpg" width="1200" height="900" alt="A smartphone beside a laptop" loading="lazy">
+          <img decoding="async" class="solution__img" src="assets/img/showcase-mobile-store.jpg" width="1200" height="900" alt="A smartphone beside a laptop" loading="lazy">
           <span class="m-badge solution__tag">03</span>
           <span class="solution__text"><span class="m-text-4 solution__name">Mobile Store</span><span class="m-text solution__line" dir="rtl" lang="ar">متجر موبايلات يعرض الأجهزة والأسعار ويستقبل الحجوزات</span><span class="solution__cta" dir="rtl" lang="ar">اطلب الحل ده</span></span>
         </a></li>
         <li><a class="solution" href="#order" data-order-solution="Restaurant" aria-label="اطلب موقع مطعم">
-          <img class="solution__img" src="assets/img/showcase-restaurant.jpg" width="1200" height="900" alt="A modern restaurant dining room" loading="lazy">
+          <img decoding="async" class="solution__img" src="assets/img/showcase-restaurant.jpg" width="1200" height="900" alt="A modern restaurant dining room" loading="lazy">
           <span class="m-badge solution__tag">04</span>
           <span class="solution__text"><span class="m-text-4 solution__name">Restaurant</span><span class="m-text solution__line" dir="rtl" lang="ar">موقع مطعم يعرض المنيو ويستقبل الطلبات والحجوزات</span><span class="solution__cta" dir="rtl" lang="ar">اطلب الحل ده</span></span>
         </a></li>
         <li><a class="solution" href="#order" data-order-solution="Clinic" aria-label="اطلب نظام عيادة">
-          <img class="solution__img" src="assets/img/showcase-clinic.jpg" width="1200" height="900" alt="A doctor speaking with a patient in a clinic" loading="lazy">
+          <img decoding="async" class="solution__img" src="assets/img/showcase-clinic.jpg" width="1200" height="900" alt="A doctor speaking with a patient in a clinic" loading="lazy">
           <span class="m-badge solution__tag">05</span>
           <span class="solution__text"><span class="m-text-4 solution__name">Clinic</span><span class="m-text solution__line" dir="rtl" lang="ar">نظام عيادة ينظم الحجوزات وملفات المرضى والمتابعة</span><span class="solution__cta" dir="rtl" lang="ar">اطلب الحل ده</span></span>
         </a></li>
         <li><a class="solution" href="#order" data-order-solution="Real Estate" aria-label="اطلب موقع عقارات">
-          <img class="solution__img" src="assets/img/showcase-real-estate.jpg" width="1200" height="900" alt="A modern house exterior at dusk" loading="lazy">
+          <img decoding="async" class="solution__img" src="assets/img/showcase-real-estate.jpg" width="1200" height="900" alt="A modern house exterior at dusk" loading="lazy">
           <span class="m-badge solution__tag">06</span>
           <span class="solution__text"><span class="m-text-4 solution__name">Real Estate</span><span class="m-text solution__line" dir="rtl" lang="ar">موقع عقارات يعرض الوحدات بالصور ويوصل العميل بيك بسرعة</span><span class="solution__cta" dir="rtl" lang="ar">اطلب الحل ده</span></span>
         </a></li>
@@ -1009,7 +1044,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <div class="order__step"><span class="order__step-num">02</span><span class="order__step-name">Tell us the details</span><span class="order__step-line" dir="rtl" lang="ar">اكتب اسمك ووصف سريع للي محتاجه</span></div>
     <div class="order__step"><span class="order__step-num">03</span><span class="order__step-name">Send on WhatsApp</span><span class="order__step-line" dir="rtl" lang="ar">ضغطة واحدة وطلبك يوصلنا ونرد عليك</span></div>
   </div>
-  <form class="order__card" id="order-form" novalidate>
+  <form class="order__card" id="order-form" novalidate aria-label="Start your project order form">
     <p class="order__label">What do you want to build?<small dir="rtl" lang="ar">اختار الحل المطلوب</small></p>
     <div class="order__chips" id="order-chips" role="group" aria-label="Choose your solution">
         <button class="order__chip" type="button" aria-pressed="false" data-solution="E-Commerce Store" data-solution-ar="متجر إلكتروني">E-Commerce Store<small dir="rtl" lang="ar">متجر إلكتروني</small></button>
@@ -1026,16 +1061,16 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <button class="order__chip" type="button" aria-pressed="false" data-solution="Other" data-solution-ar="حاجة تانية">Other<small dir="rtl" lang="ar">حاجة تانية</small></button>
     </div>
     <div class="order__grid">
-      <label class="order__field">Your name <span dir="rtl" lang="ar">اسمك</span><input class="order__input" id="order-name" name="name" type="text" autocomplete="name" placeholder="اكتب اسمك هنا" dir="auto"></label>
-      <label class="order__field">Phone <span dir="rtl" lang="ar">رقمك اختياري</span><input class="order__input" id="order-phone" name="phone" type="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr"></label>
-      <label class="order__field order__field--wide">Project details <span dir="rtl" lang="ar">تفاصيل المشروع</span><textarea class="order__input" id="order-details" name="details" rows="4" placeholder="اكتب باختصار انت محتاج ايه وايه أهم حاجة في المشروع" dir="auto"></textarea></label>
+      <label class="order__field">Your name <span dir="rtl" lang="ar">اسمك</span><input class="order__input" id="order-name" name="name" aria-label="Your name اسمك" required type="text" autocomplete="name" placeholder="اكتب اسمك هنا" dir="auto"></label>
+      <label class="order__field">Phone <span dir="rtl" lang="ar">رقمك اختياري</span><input class="order__input" id="order-phone" name="phone" aria-label="Your phone رقمك اختياري" inputmode="tel" type="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr"></label>
+      <label class="order__field order__field--wide">Project details <span dir="rtl" lang="ar">تفاصيل المشروع</span><textarea class="order__input" id="order-details" name="details" aria-label="Project details تفاصيل المشروع" rows="4" placeholder="اكتب باختصار انت محتاج ايه وايه أهم حاجة في المشروع" dir="auto"></textarea></label>
     </div>
     <div class="order__summary" aria-live="polite">
       <p class="order__summary-title">Your WhatsApp message</p>
       <p class="order__summary-text" id="order-summary" dir="rtl" lang="ar">اختار الحل الأول وهنجهز لك رسالة الطلب هنا</p>
     </div>
     <div class="order__actions">
-      <button class="order__send" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg><span dir="rtl" lang="ar">ابعت الطلب واتساب</span></button>
+      <button class="order__send" type="submit" aria-label="Send your project request on WhatsApp ابعت الطلب واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg><span dir="rtl" lang="ar">ابعت الطلب واتساب</span></button>
       <p class="order__status" id="order-status" role="status" aria-live="polite" dir="rtl" lang="ar">الرد بيكون على واتساب الشركة 01503390381</p>
     </div>
   </form>
@@ -1056,27 +1091,27 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <div class="again__swing">
       <ul class="again__wheel" data-8b-items data-8b-box="again-wheel@section">
         <li class="partner">
-          <div class="partner__card"><img class="partner__img" src="assets/img/code.jpg" width="900" height="1125" alt="A sunset sky and a wing seen through an airplane window" loading="lazy">
+          <div class="partner__card"><img decoding="async" class="partner__img" src="assets/img/code.jpg" width="1200" height="800" alt="Software development at Cyber Code" loading="lazy">
           <div class="partner__text"><span class="m-badge partner__year">01</span><h3 class="m-text-4 partner__name">Web Development</h3><p class="m-text partner__line" dir="rtl" lang="ar">مواقع شركات احترافية سريعة ومتجاوبة.</p></div></div>
         </li>
         <li class="partner">
-          <div class="partner__card"><img class="partner__img" src="assets/img/about.jpg" width="900" height="1125" alt="A barista pouring milk into a latte" loading="lazy">
+          <div class="partner__card"><img decoding="async" class="partner__img" src="assets/img/about.jpg" width="1200" height="800" alt="Cyber Code software company in Alexandria" loading="lazy">
           <div class="partner__text"><span class="m-badge partner__year">02</span><h3 class="m-text-4 partner__name">Web Systems</h3><p class="m-text partner__line" dir="rtl" lang="ar">أنظمة إدارية مصممة على مقاس شغلك.</p></div></div>
         </li>
         <li class="partner">
-          <div class="partner__card"><img class="partner__img" src="assets/img/security.jpg" width="900" height="1125" alt="A hiker with a backpack standing on a rock above green mountains" loading="lazy">
+          <div class="partner__card"><img decoding="async" class="partner__img" src="assets/img/security.jpg" width="1200" height="800" alt="Secure software and HTTPS launch" loading="lazy">
           <div class="partner__text"><span class="m-badge partner__year">03</span><h3 class="m-text-4 partner__name">Graduation Projects</h3><p class="m-text partner__line" dir="rtl" lang="ar">مشاريع تخرج كاملة بالتوثيق والعرض.</p></div></div>
         </li>
         <li class="partner">
-          <div class="partner__card"><img class="partner__img" src="assets/img/youtube.jpg" width="900" height="1125" alt="Rows of arcade machines glowing with neon light" loading="lazy">
+          <div class="partner__card"><img decoding="async" class="partner__img" src="assets/img/youtube.jpg" width="1200" height="900" alt="YouTube AI dashboard" loading="lazy">
           <div class="partner__text"><span class="m-badge partner__year">04</span><h3 class="m-text-4 partner__name">Dashboards</h3><p class="m-text partner__line" dir="rtl" lang="ar">لوحات تحكم وتقارير لحظة بلحظة.</p></div></div>
         </li>
         <li class="partner">
-          <div class="partner__card"><img class="partner__img" src="assets/img/team.jpg" width="900" height="1125" alt="A cyclist riding past a red-brick city hall under a blue sky" loading="lazy">
+          <div class="partner__card"><img decoding="async" class="partner__img" src="assets/img/team.jpg" width="1200" height="800" alt="Cyber Code team building a web system" loading="lazy">
           <div class="partner__text"><span class="m-badge partner__year">05</span><h3 class="m-text-4 partner__name">Automation &amp; Bots</h3><p class="m-text partner__line" dir="rtl" lang="ar">أتمتة وبوتات توفر وقتك ومجهودك.</p></div></div>
         </li>
         <li class="partner">
-          <div class="partner__card"><img class="partner__img" src="assets/img/dashboard.jpg" width="900" height="1125" alt="A nurse comforting a young child on a sofa" loading="lazy">
+          <div class="partner__card"><img decoding="async" class="partner__img" src="assets/img/dashboard.jpg" width="1200" height="800" alt="Analytics dashboard for YouTube channels" loading="lazy">
           <div class="partner__text"><span class="m-badge partner__year">06</span><h3 class="m-text-4 partner__name">E-Commerce</h3><p class="m-text partner__line" dir="rtl" lang="ar">متاجر إلكترونية تبيع على مدار الساعة.</p></div></div>
         </li>
       </ul>
@@ -1097,7 +1132,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <p class="m-text-5 service__line" dir="rtl" lang="ar">تصميم واجهات عالمية سهلة ومبهرة في نفس الوقت.</p>
         <ul class="service__tags" data-8b-items><li class="m-badge">Domains</li><li class="m-badge">Wireframes</li><li class="m-badge">UI Design</li><li class="m-badge">Design Systems</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="assets/img/hero.jpg" width="1200" height="900" alt="Pink and green printed boxes stacked together" loading="lazy"></div>
+      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img decoding="async" src="assets/img/hero.jpg" width="1200" height="800" alt="Cyber Code software company" loading="lazy"></div>
       <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
@@ -1106,7 +1141,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <p class="m-text-5 service__line" dir="rtl" lang="ar">برمجة نظيفة وسريعة وقابلة للتوسع مع نمو شغلك.</p>
         <ul class="service__tags" data-8b-items><li class="m-badge">Front-End</li><li class="m-badge">Back-End</li><li class="m-badge">APIs</li><li class="m-badge">Databases</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="assets/img/code.jpg" width="1200" height="900" alt="A hand holding a phone that shows a food ordering app" loading="lazy"></div>
+      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img decoding="async" src="assets/img/code.jpg" width="1200" height="800" alt="Software development at Cyber Code" loading="lazy"></div>
       <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
@@ -1115,7 +1150,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <p class="m-text-5 service__line" dir="rtl" lang="ar">تأمين موقعك وبيانات عملائك من أول يوم.</p>
         <ul class="service__tags" data-8b-items><li class="m-badge">HTTPS</li><li class="m-badge">Hardening</li><li class="m-badge">Backups</li><li class="m-badge">Monitoring</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="assets/img/about.jpg" width="1200" height="900" alt="A large advertisement on the side of a city building" loading="lazy"></div>
+      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img decoding="async" src="assets/img/about.jpg" width="1200" height="800" alt="Cyber Code software company in Alexandria" loading="lazy"></div>
       <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
@@ -1124,7 +1159,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <p class="m-text-5 service__line" dir="rtl" lang="ar">نشر على استضافة سريعة وربط نطاقك الخاص.</p>
         <ul class="service__tags" data-8b-items><li class="m-badge">Domains</li><li class="m-badge">Hosting</li><li class="m-badge">SSL</li><li class="m-badge">Performance</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="assets/img/security.jpg" width="1200" height="900" alt="A wall of printed sticky notes from a research workshop" loading="lazy"></div>
+      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img decoding="async" src="assets/img/security.jpg" width="1200" height="800" alt="Secure software and HTTPS launch" loading="lazy"></div>
       <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
@@ -1133,7 +1168,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <p class="m-text-5 service__line" dir="rtl" lang="ar">دعم وتطوير مستمر بعد الإطلاق، مش بنسيبك.</p>
         <ul class="service__tags" data-8b-items><li class="m-badge">Support</li><li class="m-badge">Updates</li><li class="m-badge">Analytics</li><li class="m-badge">New Features</li></ul>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="assets/img/dashboard.jpg" width="1200" height="900" alt="Violet light trails curving across a dark background" loading="lazy"></div>
+      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img decoding="async" src="assets/img/dashboard.jpg" width="1200" height="800" alt="Analytics dashboard for YouTube channels" loading="lazy"></div>
       <span class="service__shade" aria-hidden="true"></span>
     </li>
   </ol>
@@ -1155,10 +1190,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <span class="method__arm"><span class="method__runner"></span></span>
     </div>
     <ol class="method__steps" data-8b-items data-8b-fixed="4">
-      <li class="step"><h3 class="m-text-4">Listen</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">نسمع فكرتك وهدفك ونفهم شغلك قبل أي تصميم.</p></li>
-      <li class="step"><h3 class="m-text-4">Build</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">نصمم ونبرمج نسخة حقيقية تشوفها وتجربها بنفسك.</p></li>
-      <li class="step"><h3 class="m-text-4">Refine</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">نراجع معاك ونظبط كل تفصيلة لحد ما ترضى تماماً.</p></li>
-      <li class="step"><h3 class="m-text-4">Launch</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">نطلق المشروع وندعمه ونطوره مع نمو شغلك.</p></li>
+      <li class="step"><h3 class="m-text-4">Consultation</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">استشارة مجانية على واتساب نسمع فيها فكرتك ونفهم شغلك ونقولك التكلفة والمدة بوضوح قبل ما نبدأ.</p></li>
+      <li class="step"><h3 class="m-text-4">Sample First</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">تشوف عينة حقيقية من شغلك وتجربها بنفسك ومفيش نشر قبل موافقتك على العينة.</p></li>
+      <li class="step"><h3 class="m-text-4">Launch</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">بعد اعتمادك بننشر المشروع ونربط نطاقك ونفعل شهادة الأمان ونتأكد إنه شغال على موبايلك.</p></li>
+      <li class="step"><h3 class="m-text-4">Support</h3><p class="m-text-5 step__text" dir="rtl" lang="ar">بعد الإطلاق بنفضل معاك دعم وتعديلات وتطوير مع نمو شغلك ومش بنسيبك لوحدك.</p></li>
     </ol>
   </div>
 </section>
@@ -1170,11 +1205,11 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <p class="m-text-5 studio__lead" data-8b-motion="ink" data-8b-split="words">Cyber Code is a software company crafting websites, systems and digital products with world-class design. <span dir="rtl" lang="ar">شركة برمجيات بتصمم وتبرمج منتجات رقمية بمستوى عالمي.</span></p>
   </div>
   <div class="studio__collage" data-8b-box="studio-collage@section">
-    <figure class="shot shot--wide" style="--studio-tilt: -8deg" data-8b-box="studio-shot"><img src="assets/img/team.jpg" width="1400" height="933" alt="A team working together around a desk in a colourful studio" loading="lazy"></figure>
-    <figure class="shot shot--tall" style="--studio-tilt: 6deg" data-8b-box="studio-shot"><img src="assets/img/code.jpg" width="900" height="1200" alt="Two colleagues laughing together on a blue chair" loading="lazy"></figure>
-    <figure class="shot shot--tall" style="--studio-tilt: -4deg" data-8b-box="studio-shot"><img src="assets/img/about.jpg" width="900" height="1200" alt="A smiling designer standing in front of a warm wall" loading="lazy"></figure>
-    <figure class="shot shot--wide" style="--studio-tilt: 9deg" data-8b-box="studio-shot"><img src="assets/img/hero.jpg" width="1400" height="933" alt="Four people collaborating around a table seen from above" loading="lazy"></figure>
-    <figure class="shot shot--wide" style="--studio-tilt: -6deg" data-8b-box="studio-shot"><img src="assets/img/security.jpg" width="1400" height="933" alt="A team discussing ideas in front of a wall of notes" loading="lazy"></figure>
+    <figure class="shot shot--wide" style="--studio-tilt: -8deg" data-8b-box="studio-shot"><img decoding="async" src="assets/img/team.jpg" width="1200" height="800" alt="Cyber Code team building a web system" loading="lazy"></figure>
+    <figure class="shot shot--tall" style="--studio-tilt: 6deg" data-8b-box="studio-shot"><img decoding="async" src="assets/img/code.jpg" width="1200" height="800" alt="Software development at Cyber Code" loading="lazy"></figure>
+    <figure class="shot shot--tall" style="--studio-tilt: -4deg" data-8b-box="studio-shot"><img decoding="async" src="assets/img/about.jpg" width="1200" height="800" alt="Cyber Code software company in Alexandria" loading="lazy"></figure>
+    <figure class="shot shot--wide" style="--studio-tilt: 9deg" data-8b-box="studio-shot"><img decoding="async" src="assets/img/hero.jpg" width="1200" height="800" alt="Cyber Code software company" loading="lazy"></figure>
+    <figure class="shot shot--wide" style="--studio-tilt: -6deg" data-8b-box="studio-shot"><img decoding="async" src="assets/img/security.jpg" width="1200" height="800" alt="Secure software and HTTPS launch" loading="lazy"></figure>
     <div class="studio__roles">
       <h3 class="m-text-7" data-8b-motion="rise">Company Info<span class="m-dot" aria-hidden="true"></span></h3>
       <ul data-8b-items>
@@ -1194,10 +1229,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
   <div class="journal__body">
     <div class="journal__frame" data-8b-items data-8b-fixed="4">
-      <img class="journal__shot" src="assets/img/dashboard.jpg" width="1000" height="1250" alt="A speaker on a stage addressing a large audience in a dim hall" loading="lazy">
-      <img class="journal__shot" src="assets/img/night.jpg" width="1000" height="1250" alt="A smiling woman working on a laptop at a bright desk" loading="lazy">
-      <img class="journal__shot" src="assets/img/store.jpg" width="1000" height="1250" alt="Bold yellow and blue type printed on a box" loading="lazy">
-      <img class="journal__shot" src="assets/img/farm.jpg" width="1000" height="1250" alt="Handwritten sticky notes pinned to a corkboard after a research session" loading="lazy">
+      <img decoding="async" class="journal__shot" src="assets/img/dashboard.jpg" width="1200" height="800" alt="Analytics dashboard for YouTube channels" loading="lazy">
+      <img decoding="async" class="journal__shot" src="assets/img/night.jpg" width="1200" height="800" alt="Night shift program with prayer times and group chat" loading="lazy">
+      <img decoding="async" class="journal__shot" src="assets/img/store.jpg" width="1200" height="800" alt="E-commerce store with WhatsApp ordering" loading="lazy">
+      <img decoding="async" class="journal__shot" src="assets/img/farm.jpg" width="1200" height="800" alt="Crops management system for farms" loading="lazy">
     </div>
     <ol class="journal__list" data-8b-items data-8b-fixed="4">
       <li class="story"><p class="m-text-6 story__meta"><span>Launch</span> · <span>2026</span> · Live</p><h3 class="m-text-7">Al-Rahma Labor System is live</h3><p class="m-text story__text" dir="rtl" lang="ar">نظام إدارة متكامل لشركة توريد عمالة، شغال الآن على الإنترنت.</p></li>
@@ -1217,6 +1252,11 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <details class="faq__item"><summary class="m-text-7">Will I see a sample first?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Yes. You approve the sample first, and only then we publish and connect your domain.</p></details>
     <details class="faq__item"><summary class="m-text-7">Do you connect my domain?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Yes, we connect your domain and enable HTTPS so your site is secure.</p></details>
     <details class="faq__item"><summary class="m-text-7">Where are you based?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Alexandria, Egypt, working with clients everywhere online.</p></details>
+    <details class="faq__item"><summary class="m-text-7">How much does it cost?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Pricing depends on what you need. <span dir="rtl" lang="ar">السعر بيتحدد حسب حجم المشروع ومميزاته وبعد الاستشارة بنقولك التكلفة كاملة بوضوح قبل ما نبدأ ومن غير مفاجآت.</span></p></details>
+    <details class="faq__item"><summary class="m-text-7">How long does it take?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Timeline depends on scope. <span dir="rtl" lang="ar">المدة بتتحدد حسب المشروع وبنتفق عليها من الأول وبتشوف عينة قبل النشر عشان تتابع التقدم بنفسك.</span></p></details>
+    <details class="faq__item"><summary class="m-text-7">What about support after launch?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">We stay with you after launch. <span dir="rtl" lang="ar">الدعم مكمل بعد الإطلاق للتعديلات والتطوير وحل أي مشكلة على واتساب الشركة.</span></p></details>
+    <details class="faq__item"><summary class="m-text-7">Can I order on WhatsApp?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Yes, any time. <span dir="rtl" lang="ar">اختار الحل من قسم Start your project واكتب تفاصيلك وطلبك هيوصلنا واتساب جاهز على 01503390381.</span></p></details>
+
   </div>
 </section>
 
@@ -1253,7 +1293,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 
 <!-- footer: closing greeting "Bye" with the round photo full stop, link columns, newsletter, copyright and the Design: 8B credit (animation: scene:footer) -->
 <footer id="footer" data-8b-section="footer">
-  <p class="m-text-2 footer__bye" style="--len:3"><span class="footer__word">Bye</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="assets/img/hero.jpg" width="1200" height="1200" alt=""><span class="footer__tint"></span></span></span></p>
+  <p class="m-text-2 footer__bye" style="--len:3"><span class="footer__word">Bye</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img decoding="async" loading="lazy" class="footer__img" src="assets/img/hero.jpg" width="1200" height="800" alt="Cyber Code software company"><span class="footer__tint"></span></span></span></p>
   <div class="footer__grid">
     <nav class="footer__col" aria-label="Footer">
       <p class="m-text-6 footer__label">Explore</p>
